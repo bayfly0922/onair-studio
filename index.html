@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OnAir Studio — Support</title>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --ink: #18181b;
+      --muted: #6b6b73;
+      --border: #e6e4de;
+      --accent: #e85d2a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 72px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+    }
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: var(--accent);
+      display: inline-block;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 13px;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+    nav a:hover { color: var(--ink); }
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px;
+      background: var(--surface);
+    }
+    .lang-toggle button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-toggle button.active {
+      background: var(--ink);
+      color: #fff;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 36px 0 10px;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0 0 32px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      font-size: 16px;
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-top: 28px;
+    }
+    .contact-box h2 {
+      font-size: 16px;
+      margin: 0 0 8px;
+    }
+    .contact-box p {
+      margin: 0 0 14px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .mail-btn {
+      display: inline-block;
+      background: var(--ink);
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 10px 18px;
+      border-radius: 10px;
+    }
+    .mail-btn:hover { opacity: 0.88; }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    footer a {
+      color: var(--muted);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    [data-lang] { display: none; }
+    html[data-active-lang="en"] [data-lang="en"] { display: block; }
+    html[data-active-lang="zh"] [data-lang="zh"] { display: block; }
+    html[data-active-lang="en"] a[data-lang="en"],
+    html[data-active-lang="zh"] a[data-lang="zh"] { display: inline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <span class="dot"></span>
+        <span>OnAir Studio</span>
+      </div>
+      <nav>
+        <a href="privacy.html" data-lang="en">Privacy Policy</a>
+        <a href="privacy.html" data-lang="zh">隐私政策</a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" id="btn-en">EN</button>
+          <button type="button" id="btn-zh">中文</button>
+        </div>
+      </nav>
+    </header>
+
+    <main data-lang="en">
+      <h1>Support</h1>
+      <p class="lead">Need help with OnAir Studio? Here are quick answers to common questions, or reach out directly by email.</p>
+
+      <div class="card">
+        <h2>How do I restore my OnAir Studio Pro purchase?</h2>
+        <p>Open OnAir Studio, go to the <strong>Me</strong> tab, tap the <strong>OnAir Studio Pro</strong> card, and choose <strong>Restore Purchases</strong>. Make sure you are signed in with the same Apple Account used for the original purchase.</p>
+      </div>
+
+      <div class="card">
+        <h2>How does iCloud Sync work?</h2>
+        <p>OnAir Studio stores your projects and schedules locally on your device first. With Pro unlocked, optional iCloud Drive sync keeps your workspace updated across your own Apple devices signed into the same iCloud account. Make sure iCloud Drive is enabled in iOS Settings.</p>
+      </div>
+
+      <div class="card">
+        <h2>How do I add the Home Screen Widget?</h2>
+        <p>Long-press an empty area on your iPhone Home Screen, tap the <strong>+</strong> button in the top-left corner, search for <strong>OnAir Studio</strong>, and choose your preferred widget size.</p>
+      </div>
+
+      <div class="contact-box">
+        <h2>Contact Us</h2>
+        <p>Have a bug report, feature suggestion, or question about your purchase? Email us anytime and we will get back to you as soon as possible.</p>
+        <a class="mail-btn" href="mailto:onair.studio@icloud.com">onair.studio@icloud.com</a>
+      </div>
+    </main>
+
+    <main data-lang="zh">
+      <h1>技术支持</h1>
+      <p class="lead">使用 OnAir Studio 遇到问题？这里整理了常见解答，也欢迎随时发邮件联系我们。</p>
+
+      <div class="card">
+        <h2>更换设备后如何恢复 OnAir Studio Pro？</h2>
+        <p>打开 OnAir Studio，进入「<strong>我的</strong>」页面，点击 <strong>OnAir Studio Pro</strong> 卡片并选择「<strong>恢复购买</strong>」。请确认当前设备登录的是原购买时使用的同一 Apple 账号。</p>
+      </div>
+
+      <div class="card">
+        <h2>iCloud 同步是如何工作的？</h2>
+        <p>OnAir Studio 默认将项目与排期数据保存在本地设备。解锁 Pro 后可开启个人 iCloud 同步，在登录同一 iCloud 账号的设备间保持进度一致。请确认 iPhone「设置」中的 iCloud 云盘已开启。</p>
+      </div>
+
+      <div class="card">
+        <h2>怎么把排期小组件添加到桌面？</h2>
+        <p>在 iPhone 主屏幕空白处长按，点击左上角「<strong>+</strong>」号，搜索 <strong>OnAir Studio</strong>，选择喜欢的尺寸即可添加。</p>
+      </div>
+
+      <div class="contact-box">
+        <h2>联系支持</h2>
+        <p>遇到问题、购买疑问或有任何功能建议，欢迎直接发邮件，我们会尽快回复。</p>
+        <a class="mail-btn" href="mailto:onair.studio@icloud.com">onair.studio@icloud.com</a>
+      </div>
+    </main>
+
+    <footer>
+      <span>© 2026 Yuxuan Pan · OnAir Studio</span>
+      <span>
+        <a href="privacy.html" data-lang="en">Privacy Policy</a>
+        <a href="privacy.html" data-lang="zh">隐私政策</a>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.setAttribute('data-active-lang', lang);
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+    }
+    const initLang = (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+    setLang(initLang);
+    document.getElementById('btn-en').addEventListener('click', () => setLang('en'));
+    document.getElementById('btn-zh').addEventListener('click', () => setLang('zh'));
+  </script>
+</body>
+</html>

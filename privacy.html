@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OnAir Studio — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --ink: #18181b;
+      --muted: #6b6b73;
+      --border: #e6e4de;
+      --accent: #e85d2a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 72px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+    }
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: var(--accent);
+      display: inline-block;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 13px;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+    nav a:hover { color: var(--ink); }
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px;
+      background: var(--surface);
+    }
+    .lang-toggle button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-toggle button.active {
+      background: var(--ink);
+      color: #fff;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 36px 0 6px;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 28px;
+    }
+    h2 {
+      font-size: 17px;
+      font-weight: 600;
+      margin: 28px 0 8px;
+    }
+    p, li {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 16px;
+    }
+    li { margin-bottom: 6px; }
+    a { color: var(--ink); }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    footer a {
+      color: var(--muted);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    [data-lang] { display: none; }
+    html[data-active-lang="en"] [data-lang="en"] { display: block; }
+    html[data-active-lang="zh"] [data-lang="zh"] { display: block; }
+    html[data-active-lang="en"] a[data-lang="en"],
+    html[data-active-lang="zh"] a[data-lang="zh"] { display: inline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <span class="dot"></span>
+        <span>OnAir Studio</span>
+      </div>
+      <nav>
+        <a href="index.html" data-lang="en">Support</a>
+        <a href="index.html" data-lang="zh">技术支持</a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" id="btn-en">EN</button>
+          <button type="button" id="btn-zh">中文</button>
+        </div>
+      </nav>
+    </header>
+
+    <main data-lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective Date: December 15, 2026</p>
+
+      <p>OnAir Studio is designed to be private by default. We do not operate any backend servers, do not require an account, and do not collect, sell, or share your personal data.</p>
+
+      <h2>1. Data Stored on Your Device &amp; iCloud</h2>
+      <p>All content you create in OnAir Studio — including projects, posting schedules, notes, platform settings, and Hall of Hits records — is stored locally on your device. If you enable optional iCloud Sync, your data is synced directly through your personal Apple iCloud account using Apple's iCloud Documents service. The developer cannot access your iCloud data.</p>
+
+      <h2>2. In-App Purchases</h2>
+      <p>OnAir Studio Pro is offered as a one-time non-consumable purchase processed entirely by Apple through StoreKit. We do not receive or store your payment card details, billing address, or Apple Account credentials.</p>
+
+      <h2>3. No Tracking, Ads, or Third-Party Analytics</h2>
+      <ul>
+        <li>We do not display advertisements.</li>
+        <li>We do not integrate third-party analytics, crash-reporting SDKs, or advertising trackers.</li>
+        <li>We do not track you across apps or websites.</li>
+      </ul>
+
+      <h2>4. Clipboard &amp; External Links</h2>
+      <p>When you explicitly tap copy or open-platform actions inside the app, OnAir Studio copies your selected text to the system clipboard or opens the target link/app you chose. The app never reads your clipboard in the background.</p>
+
+      <h2>5. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:onair.studio@icloud.com">onair.studio@icloud.com</a>.</p>
+    </main>
+
+    <main data-lang="zh">
+      <h1>隐私政策</h1>
+      <p class="updated">生效日期：2026 年 12 月 15 日</p>
+
+      <p>OnAir Studio 坚持「隐私优先、本地优先」原则。我们不运营任何自有后端服务器，不需要注册或登录账号，也不收集、出售或共享你的任何个人数据。</p>
+
+      <h2>1. 本地数据与 iCloud 同步</h2>
+      <p>你在 OnAir Studio 中创建的全部内容（包括项目、发帖排期、素材笔记、自定义平台与爆款档案）默认保存在你的本地设备中。如果你开启可选的 iCloud 同步功能，数据将直接通过你个人的 Apple iCloud 账号（iCloud Documents）在你的设备间同步，开发者无法查看或访问你的任何 iCloud 数据。</p>
+
+      <h2>2. App 内购买</h2>
+      <p>OnAir Studio Pro 为一次性买断内购项目，全部交易均由 Apple 通过 StoreKit 官方通道处理。我们不会获取或存储你的银行卡信息、账单地址或 Apple 账号凭据。</p>
+
+      <h2>3. 无广告、无追踪、无第三方统计</h2>
+      <ul>
+        <li>本应用不包含任何广告。</li>
+        <li>本应用不接入任何第三方统计、崩溃采集或广告追踪 SDK。</li>
+        <li>本应用不会跨应用或跨网站追踪你的行为。</li>
+      </ul>
+
+      <h2>4. 剪贴板与外部跳转</h2>
+      <p>仅在你主动点击复制或快捷跳转平台按钮时，应用才会将你选中的文案写入系统剪贴板或打开对应链接。应用绝不会在后台读取你的剪贴板内容。</p>
+
+      <h2>5. 联系我们</h2>
+      <p>如对本隐私政策有任何疑问，请通过邮件联系：<a href="mailto:onair.studio@icloud.com">onair.studio@icloud.com</a>。</p>
+    </main>
+
+    <footer>
+      <span>© 2026 Yuxuan Pan · OnAir Studio</span>
+      <span>
+        <a href="index.html" data-lang="en">Support</a>
+        <a href="index.html" data-lang="zh">技术支持</a>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.setAttribute('data-active-lang', lang);
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+    }
+    const initLang = (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+    setLang(initLang);
+    document.getElementById('btn-en').addEventListener('click', () => setLang('en'));
+    document.getElementById('btn-zh').addEventListener('click', () => setLang('zh'));
+  </script>
+</body>
+</html>
