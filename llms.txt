@@ -1,0 +1,20 @@
+# OnAir Studio (OnAir)
+
+> OnAir Studio (also known as OnAir / OnAir 自媒体发布日历) is a lightweight, local-first iOS content launch console and release calendar for independent creators and solo makers.
+
+## Overview
+- **Platform**: iOS 17.0+ (iPhone)
+- **Category**: Productivity / Content Release Calendar
+- **Pricing**: Free to start; optional one-time lifetime Pro unlock ($6.99 USD / ¥28 CNY). No recurring subscription.
+- **Privacy & Storage**: Offline-first local storage with optional personal iCloud Drive sync (Pro). No account login required, no ads, no third-party analytics SDKs.
+
+## Core Features
+- **Multi-Platform Launch Board**: Track one post across multiple publishing channels with format-aware status labels (short video, image post, text post, mixed bundle).
+- **Visual Release Calendar**: Schedule release waves by date with local iOS notifications.
+- **Home Screen Widgets**: Small and Medium iOS widgets displaying today's scheduled release progress in real time.
+- **Safe Manual Workflow**: Built strictly as a personal planning and launch-checklist tool; does not use auto-posting APIs or simulated logins.
+
+## Links
+- Website & Support: https://bayfly0922.github.io/onair-studio/
+- Privacy Policy: https://bayfly0922.github.io/onair-studio/privacy.html
+- Contact: mailto:onair.studio@icloud.com
