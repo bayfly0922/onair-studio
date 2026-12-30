@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OnAir Studio (OnAir) — iOS Content Launch Console &amp; Release Calendar</title>
-  <meta name="description" content="OnAir Studio (OnAir) is a lightweight, local-first iOS release calendar and launch console for independent creators. Track posts across platforms, schedule release waves, and check today's progress from your Home Screen widget—no login, no subscription." />
+  <title>OnAir — Content Calendar &amp; Manual Launch Console for iPhone</title>
+  <meta name="description" content="OnAir is a local-first iPhone content calendar and manual multi-platform launch board for creators and indie makers. Track posts across channels, manage alt accounts and community rules, and check progress from Home Screen widgets—no account linking, no subscription." />
   <link rel="canonical" href="https://bayfly0922.github.io/onair-studio/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="OnAir Studio (OnAir) — Content Launch Console &amp; Release Calendar for iPhone" />
-  <meta property="og:description" content="Lightweight, offline-first iOS launch board, release calendar, and Home Screen widget for multi-platform creators. One-time Pro unlock, zero tracking." />
+  <meta property="og:title" content="OnAir — Content Calendar &amp; Manual Launch Console for iPhone" />
+  <meta property="og:description" content="Manual multi-platform launch board, drag-and-drop content calendar, pixel black-cat broadcast studio, and Home Screen widgets for creators. One-time Pro unlock, zero tracking." />
   <meta property="og:url" content="https://bayfly0922.github.io/onair-studio/" />
   <script type="application/ld+json">
   {
@@ -16,12 +16,13 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
-        "name": "OnAir Studio",
-        "alternateName": ["OnAir", "OnAir 自媒体发布日历"],
+        "name": "OnAir",
+        "alternateName": ["OnAir: Content Calendar", "OnAir - 自媒體發布日曆", "OnAir - 自媒体发布日历"],
         "operatingSystem": "iOS 17.0+",
         "applicationCategory": "ProductivityApplication",
-        "description": "A local-first iOS content launch console and release calendar for creators managing posts across multiple platforms. Features a multi-platform launch board, visual release calendar, Home Screen widgets, and optional iCloud Drive sync.",
+        "description": "A local-first iOS manual multi-platform launch board and content calendar for creators and indie makers. Features tactile status faders, community rules notes, alt-account launch reminders, pixel black-cat studio companion, Home Screen widgets, and optional personal iCloud Drive sync.",
         "url": "https://bayfly0922.github.io/onair-studio/",
+        "downloadUrl": "https://apps.apple.com/app/id6847230711",
         "author": {
           "@type": "Person",
           "name": "Yuxuan Pan"
@@ -30,7 +31,7 @@
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD",
-          "description": "Free to start with an optional one-time Pro lifetime unlock ($6.99 / ¥28). No recurring subscription."
+          "description": "Free to start (1 project, up to 4 platforms, 3 Hall of Hits records) with an optional one-time OnAir Pro lifetime unlock ($6.99 USD). No recurring subscription."
         }
       },
       {
@@ -38,34 +39,34 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is OnAir Studio (OnAir)?",
+            "name": "What is OnAir?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "OnAir Studio (OnAir) is a lightweight iPhone app designed for independent creators, indie developers, and multi-platform publishers to track content production status, schedule release dates, and monitor daily publishing progress via iOS Home Screen widgets."
+              "text": "OnAir is a local-first iPhone launch board and content calendar built for solo creators, multi-platform writers, and indie makers to plan launch dates, track per-channel status manually, manage alt accounts and community rules, and monitor progress via Home Screen widgets."
             }
           },
           {
             "@type": "Question",
-            "name": "Does OnAir Studio require an account or subscription?",
+            "name": "Does OnAir require account linking or a subscription?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. OnAir Studio works completely offline with local-first storage and requires no account login. Core features are free, with an optional one-time lifetime Pro unlock and no recurring subscription."
+              "text": "No. OnAir never links your social accounts, stores no passwords, and uses no third-party auto-posting APIs. Core workflow is free (1 project and up to 4 platforms), with an optional one-time OnAir Pro lifetime purchase and zero subscriptions."
             }
           },
           {
             "@type": "Question",
-            "name": "How does iCloud Sync work in OnAir Studio?",
+            "name": "How does iCloud Sync work in OnAir?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Your projects and schedules are stored locally on your iPhone first. With Pro unlocked, optional iCloud Drive sync keeps your workspace updated across your Apple devices signed into the same iCloud account."
+              "text": "Your projects, schedules, and spot notes are stored locally on your iPhone first. With OnAir Pro unlocked, optional iCloud Drive sync keeps your workspace updated across your Apple devices signed into the same iCloud account."
             }
           },
           {
             "@type": "Question",
-            "name": "How do I restore my OnAir Studio Pro purchase?",
+            "name": "How do I restore my OnAir Pro purchase?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Open OnAir Studio, go to the Me tab, tap the OnAir Studio Pro card, and choose Restore Purchases while signed into the same Apple Account."
+              "text": "Open OnAir, go to the Me tab, tap Restore Purchases under the OnAir Pro card while signed into the same Apple Account used for the original purchase."
             }
           }
         ]
@@ -90,7 +91,7 @@
       padding: 0;
       background: var(--bg);
       color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "PingFang TC", "Helvetica Neue", sans-serif;
       line-height: 1.7;
       -webkit-font-smoothing: antialiased;
     }
@@ -180,6 +181,24 @@
       max-width: 640px;
       margin: 0 0 24px;
     }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .store-btn {
+      display: inline-block;
+      background: var(--ink);
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 10px 18px;
+      border-radius: 10px;
+    }
+    .store-btn:hover { opacity: 0.88; }
     .pill-row {
       display: flex;
       flex-wrap: wrap;
@@ -314,8 +333,10 @@
     [data-lang] { display: none; }
     html[data-active-lang="en"] [data-lang="en"] { display: block; }
     html[data-active-lang="zh"] [data-lang="zh"] { display: block; }
+    html[data-active-lang="zh-Hant"] [data-lang="zh-Hant"] { display: block; }
     html[data-active-lang="en"] a[data-lang="en"],
-    html[data-active-lang="zh"] a[data-lang="zh"] { display: inline; }
+    html[data-active-lang="zh"] a[data-lang="zh"],
+    html[data-active-lang="zh-Hant"] a[data-lang="zh-Hant"] { display: inline; }
   </style>
 </head>
 <body>
@@ -323,34 +344,41 @@
     <header>
       <div class="brand">
         <span class="dot"></span>
-        <span>OnAir Studio</span>
+        <span>OnAir</span>
       </div>
       <nav>
         <a href="#features" class="hide-sm" data-lang="en">Features</a>
         <a href="#features" class="hide-sm" data-lang="zh">核心功能</a>
+        <a href="#features" class="hide-sm" data-lang="zh-Hant">核心功能</a>
         <a href="#support" class="hide-sm" data-lang="en">Support</a>
         <a href="#support" class="hide-sm" data-lang="zh">技术支持</a>
+        <a href="#support" class="hide-sm" data-lang="zh-Hant">技術支援</a>
         <a href="privacy.html" data-lang="en">Privacy Policy</a>
         <a href="privacy.html" data-lang="zh">隐私政策</a>
+        <a href="privacy.html" data-lang="zh-Hant">隱私權政策</a>
         <div class="lang-toggle" role="group" aria-label="Language">
           <button type="button" id="btn-en">EN</button>
-          <button type="button" id="btn-zh">中文</button>
+          <button type="button" id="btn-zh">简体</button>
+          <button type="button" id="btn-zh-hant">繁體</button>
         </div>
       </nav>
     </header>
 
     <main data-lang="en">
       <section class="hero">
-        <div class="eyebrow">iOS Content Launch Console · OnAir</div>
+        <div class="eyebrow">iOS Content Calendar &amp; Launch Console · OnAir</div>
         <h1>One calm launchpad for every platform you publish on.</h1>
         <p class="lead">
-          OnAir Studio (OnAir) is a lightweight, offline-first iPhone app for creators and indie makers. Track each post across platforms, schedule release waves on a clean calendar, and check today's progress right from your Home Screen.
+          OnAir is a local-first iPhone launch board and content calendar for solo creators and indie makers. Track each post across channels, manage alt accounts and community rules, and ship with a pixel black-cat broadcast booth—no account linking, no subscription.
         </p>
+        <div class="cta-row">
+          <a class="store-btn" href="https://apps.apple.com/app/id6847230711">Download on the App Store</a>
+        </div>
         <div class="pill-row">
           <span class="pill">iPhone · iOS 17+</span>
           <span class="pill">Local-First &amp; iCloud Sync</span>
-          <span class="pill">Zero Login · Zero Ads</span>
-          <span class="pill">One-Time Pro Unlock</span>
+          <span class="pill">No Account Linking · Zero Ads</span>
+          <span class="pill">One-Time Pro Unlock ($6.99)</span>
         </div>
       </section>
 
@@ -360,23 +388,23 @@
       <section class="grid">
         <article class="card">
           <div class="card-num">01 — LAUNCH BOARD</div>
-          <h3>Format-Aware Status Faders</h3>
-          <p>Assign one piece of content to multiple channels and track exact readiness—whether it's a short video, carousel, or thread—without bloated project tables.</p>
+          <h3>Tactile Broadcast Faders &amp; Alt Accounts</h3>
+          <p>Map one piece of content across all your channels, duplicate platforms for alt accounts with gentle switch reminders, and light up your cyberpunk pixel black-cat studio as you ship.</p>
         </article>
         <article class="card">
-          <div class="card-num">02 — RELEASE CALENDAR</div>
-          <h3>Visual Wave Scheduling</h3>
-          <p>Plan launch dates across days and weeks with local reminders, keeping multi-platform rollouts organized without auto-posting risks.</p>
+          <div class="card-num">02 — CONTENT CALENDAR</div>
+          <h3>Drag-and-Drop Scheduling &amp; Spots</h3>
+          <p>Drag assets onto calendar days with local golden-hour reminders, and keep community posting rules in Spots so you never break a forum rule twice.</p>
         </article>
         <article class="card">
           <div class="card-num">03 — HOME WIDGETS</div>
-          <h3>Today's Progress at a Glance</h3>
-          <p>Small and Medium Home Screen widgets reflect today's scheduled posts in real time, with clear empty and all-done states.</p>
+          <h3>Companion Days &amp; Project Progress</h3>
+          <p>Pair with two minimalist Home Screen widgets: a black-cat companion day counter with unlockable studio props and a segmented VU project progress meter.</p>
         </article>
         <article class="card">
           <div class="card-num">04 — PRIVATE &amp; ONE-TIME</div>
-          <h3>No Subscription, No Tracking</h3>
-          <p>All data stays on your device first with optional iCloud Drive sync. Start free and unlock OnAir Studio Pro with a single lifetime purchase ($6.99 / ¥28).</p>
+          <h3>No Subscription, No Auto-Post Risk</h3>
+          <p>Start free with 1 project and up to 4 platforms. Upgrade to OnAir Pro with a single one-time purchase ($6.99 USD)—unlocking unlimited projects, alt accounts, watermark-free recap cards, and iCloud sync.</p>
         </article>
       </section>
 
@@ -385,20 +413,20 @@
       </div>
       <section class="faq-list">
         <article class="faq-item">
-          <h3>Who is OnAir Studio built for?</h3>
-          <p>Solo creators, indie developers, and small studios who publish across multiple social or video platforms and want a fast, tactile iPhone console instead of heavy enterprise schedulers or spreadsheets.</p>
+          <h3>How is OnAir different from auto-posting schedulers?</h3>
+          <p>Auto-posters require linking your social credentials and often don't cover closed ecosystems or strict communities. OnAir never links your accounts or stores passwords—you launch manually into the target app with zero ban risk, and you can add any custom platform in seconds.</p>
         </article>
         <article class="faq-item">
-          <h3>How do I restore my OnAir Studio Pro purchase?</h3>
-          <p>Open OnAir Studio, go to the <strong>Me</strong> tab, tap the <strong>OnAir Studio Pro</strong> card, and choose <strong>Restore Purchases</strong>. Make sure you are signed in with the same Apple Account used for the original purchase.</p>
+          <h3>How do I restore my OnAir Pro purchase?</h3>
+          <p>Open OnAir, go to the <strong>Me</strong> tab, tap <strong>Restore Purchases</strong> under the <strong>OnAir Pro</strong> card, and ensure you are signed in with the same Apple Account used for the original purchase.</p>
         </article>
         <article class="faq-item">
           <h3>How does iCloud Sync work?</h3>
-          <p>OnAir Studio stores your projects and schedules locally on your device first. With Pro unlocked, optional iCloud Drive sync keeps your workspace updated across your own Apple devices signed into the same iCloud account.</p>
+          <p>OnAir stores your projects, schedules, and notes locally on your device first. With OnAir Pro unlocked, optional iCloud Drive sync keeps your workspace updated across your own Apple devices signed into the same iCloud account.</p>
         </article>
         <article class="faq-item">
-          <h3>How do I add the Home Screen Widget?</h3>
-          <p>Long-press an empty area on your iPhone Home Screen, tap the <strong>+</strong> button in the top-left corner, search for <strong>OnAir</strong> or <strong>OnAir Studio</strong>, and choose your preferred widget size.</p>
+          <h3>How do I add the Home Screen Widgets?</h3>
+          <p>Long-press an empty area on your iPhone Home Screen, tap the <strong>+</strong> button in the top-left corner, search for <strong>OnAir</strong>, and choose either the Black-Cat Companion or Project Progress widget.</p>
         </article>
       </section>
 
@@ -411,16 +439,16 @@
 
     <main data-lang="zh">
       <section class="hero">
-        <div class="eyebrow">iPhone 自媒体发布控制台 · OnAir</div>
-        <h1>多平台发帖不混乱，一屏掌控创作与排期。</h1>
+        <div class="eyebrow">iPhone 自媒体发布日历 · OnAir</div>
+        <h1>多平台手动发射台，一屏掌控排期与战报。</h1>
         <p class="lead">
-          OnAir（OnAir Studio）是一款专为独立创作者与自媒体人打造的纯本地轻量化 iOS 发布控制台。把看板发射台、日历排期和桌面小组件装进口袋，无需注册登录、无广告追踪、买断制不订阅。
+          OnAir 是一款专为多平台独立创作者与开发者打造的本地优先 iOS 发布控制台。不绑社交账号、不走自动代发接口、不搞按月订阅，把排期、社区版规、小号切号防错与像素黑猫演播室收进一张干净的看板里。
         </p>
         <div class="pill-row">
           <span class="pill">iPhone · iOS 17+</span>
-          <span class="pill">纯本地优先 · 可选 iCloud</span>
-          <span class="pill">免登录 · 零第三方追踪</span>
-          <span class="pill">一次买断制</span>
+          <span class="pill">本地优先 · 可选 iCloud</span>
+          <span class="pill">不绑账号 · 零广告追踪</span>
+          <span class="pill">一次性买断无订阅</span>
         </div>
       </section>
 
@@ -430,23 +458,23 @@
       <section class="grid">
         <article class="card">
           <div class="card-num">01 — 看板发射台</div>
-          <h3>按素材类型动态切换状态</h3>
-          <p>一条素材分发到多个平台，短视频（未剪/已剪好）、图文（未做/已做好）、短帖状态一目了然，不用维护笨重表格。</p>
+          <h3>实体手感推子与小号切号防错</h3>
+          <p>一条素材映射到所有待发渠道，支持主号/小号分身与跳转前切号提醒；每次开播点亮赛博像素黑猫演播室，按累计开播天数解锁 6 件桌面摆件。</p>
         </article>
         <article class="card">
-          <div class="card-num">02 — 发布日历</div>
-          <h3>排期波次与本地提醒</h3>
-          <p>在干净的日历视图里安排每天的发布计划并设置本地提醒，专注手工发布节奏，不接入高风险自动发帖或模拟登录。</p>
+          <div class="card-num">02 — 内容日历与阵地</div>
+          <h3>拖拽排期与社区版规备忘</h3>
+          <p>长按素材拖入日历格排期并设置黄金时段本地提醒；在「阵地」记录各社区与论坛版规，发射前看一眼不再踩雷。</p>
         </article>
         <article class="card">
-          <div class="card-num">03 — 桌面小组件</div>
-          <h3>今日排期进度抬眼可见</h3>
-          <p>提供小号与中号 iOS 桌面小组件，实时同步今日排期完成度，清晰区分空状态与今日全部发完。</p>
+          <div class="card-num">03 — 双桌面小组件</div>
+          <h3>陪伴天数与项目目标电平条</h3>
+          <p>提供「黑猫陪伴天数」与「项目完成度」两款桌面小组件，搭配分段格状电平目标条，随时掌握阶段推进节奏。</p>
         </article>
         <article class="card">
-          <div class="card-num">04 — 隐私与买断</div>
-          <h3>数据归你自己，一次解锁终身用</h3>
-          <p>默认本地存储离线可用，解锁 Pro（¥28 / $6.99 一次性买断）后可开启个人 iCloud 云盘多端同步，拒绝按月订阅。</p>
+          <div class="card-num">04 — 隐私与买断制</div>
+          <h3>免费起步，一次解锁终身可用</h3>
+          <p>免费版完整支持核心流程（1 个项目、最多 4 个平台与 3 条爆款档案）；OnAir Pro 采用一次性买断制（无连续订阅），永久解锁无限项目、小号分身、无水印战报卡与个人 iCloud 同步。</p>
         </article>
       </section>
 
@@ -455,20 +483,20 @@
       </div>
       <section class="faq-list">
         <article class="faq-item">
-          <h3>OnAir 适合谁用？</h3>
-          <p>适合同时运营多个内容平台（如图文、短视频、专栏、海外社媒）的独立创作者、独立开发者与小团队。它不做重型团队协作，也不碰自动发帖，只帮你把「做好没、发哪天、发了没」理清。</p>
+          <h3>OnAir 需要绑定社交账号吗？会不会有封号风险？</h3>
+          <p>完全不需要。OnAir 不存密码、不串接任何第三方自动发帖接口；每一次发布都是你点击跳转后亲自在目标 App 内完成的，与正常手动发帖完全一致，且任何新平台自己填名字就能加。</p>
         </article>
         <article class="faq-item">
-          <h3>更换设备后如何恢复 OnAir Studio Pro？</h3>
-          <p>打开 App，进入「<strong>我的</strong>」页面，点击 <strong>OnAir Studio Pro</strong> 卡片并选择「<strong>恢复购买</strong>」。请确认当前设备登录的是原购买时使用的同一 Apple 账号。</p>
+          <h3>更换设备后如何恢复 OnAir Pro？</h3>
+          <p>打开 OnAir，进入「<strong>我的</strong>」页面，在 <strong>OnAir Pro</strong> 卡片下方点击「<strong>恢复购买</strong>」。请确认当前设备登录的是原购买时使用的同一 Apple 账号。</p>
         </article>
         <article class="faq-item">
           <h3>iCloud 同步是如何工作的？</h3>
-          <p>App 默认将项目与排期数据保存在本地设备。解锁 Pro 后可开启个人 iCloud 同步，在登录同一 iCloud 账号的设备间保持进度一致。请确认 iPhone「设置」中的 iCloud 云盘已开启。</p>
+          <p>OnAir 默认将项目、排期与社区备忘保存在本地设备。解锁 OnAir Pro 后可开启个人 iCloud 同步，在登录同一 iCloud 账号的设备间保持进度一致。请确认 iPhone「设置」中的 iCloud 云盘已开启。</p>
         </article>
         <article class="faq-item">
-          <h3>怎么把排期小组件添加到桌面？</h3>
-          <p>在 iPhone 主屏幕空白处长按，点击左上角「<strong>+</strong>」号，搜索 <strong>OnAir</strong> 或 <strong>OnAir Studio</strong>，选择喜欢的尺寸即可添加。</p>
+          <h3>怎么把小组件添加到桌面？</h3>
+          <p>在 iPhone 主屏幕空白处长按，点击左上角「<strong>+</strong>」号，搜索 <strong>OnAir</strong>，即可选择添加「黑猫陪伴天数」或「项目完成度」小组件。</p>
         </article>
       </section>
 
@@ -479,12 +507,86 @@
       </div>
     </main>
 
+    <main data-lang="zh-Hant">
+      <section class="hero">
+        <div class="eyebrow">iPhone 自媒體發布日曆 · OnAir</div>
+        <h1>多平台手動發射台，一屏掌控排程與戰報。</h1>
+        <p class="lead">
+          OnAir 是一款專為多平台創作者、自媒體人與獨立開發者打造的本機優先 iOS 發布控制台。不綁定社群帳號、不串接自動發文 API、沒有連續訂閱，把排程、社群版規、分身切帳防錯與像素黑貓演播室收進一張乾淨的看板裡。
+        </p>
+        <div class="cta-row">
+          <a class="store-btn" href="https://apps.apple.com/app/id6847230711">前往 App Store 下載</a>
+        </div>
+        <div class="pill-row">
+          <span class="pill">iPhone · iOS 17+</span>
+          <span class="pill">本機優先 · 選用 iCloud</span>
+          <span class="pill">免綁帳號 · 零廣告追蹤</span>
+          <span class="pill">一次性買斷無訂閱</span>
+        </div>
+      </section>
+
+      <div class="section-head" id="features">
+        <h2>01 · 核心能力</h2>
+      </div>
+      <section class="grid">
+        <article class="card">
+          <div class="card-num">01 — 看板發射台</div>
+          <h3>硬體手感推桿與分身切帳防錯</h3>
+          <p>一則素材對應所有待發平台，支援主帳/小帳分身與跳轉前切帳提醒；每次開播點亮賽博龐克像素黑貓演播室，累計開播天數可解鎖 6 款桌面道具。</p>
+        </article>
+        <article class="card">
+          <div class="card-num">02 — 內容日曆與社群陣地</div>
+          <h3>拖曳排程與版規備忘</h3>
+          <p>長按素材直接拖進日曆格排程並設定黃金時段提醒；在「社群」集中收納常投稿論壇與版規，發文前看一眼不再踩雷。</p>
+        </article>
+        <article class="card">
+          <div class="card-num">03 — 雙桌面小工具</div>
+          <h3>黑貓陪伴天數與專案完成度</h3>
+          <p>提供「黑貓陪伴天數」與「專案完成度」兩款主畫面小工具，搭配分段格狀目標電平條，一眼掌握推進節奏。</p>
+        </article>
+        <article class="card">
+          <div class="card-num">04 — 隱私與買斷制</div>
+          <h3>免費開始，一次解鎖永久使用</h3>
+          <p>免費版完整支援核心流程（1 個專案、最多 4 個平台與 3 筆爆款檔案）；OnAir Pro 為一次性買斷（無連續訂閱），永久解鎖無限專案、小帳分身、無浮水印戰報卡與個人 iCloud 跨裝置同步。</p>
+        </article>
+      </section>
+
+      <div class="section-head" id="support">
+        <h2>02 · 常見問題與技術支援</h2>
+      </div>
+      <section class="faq-list">
+        <article class="faq-item">
+          <h3>OnAir 需要綁定社群帳號嗎？會有停權風險嗎？</h3>
+          <p>完全不需要。OnAir 不儲存密碼、不串接任何第三方自動發文 API；每一次發布都是你點擊跳轉後親自在目標 App 內完成的，零停權風險，且任何新平台自己填名字就能新增。</p>
+        </article>
+        <article class="faq-item">
+          <h3>更換裝置後如何回復 OnAir Pro？</h3>
+          <p>開啟 OnAir，進入「<strong>我的</strong>」頁面，在 <strong>OnAir Pro</strong> 卡片下方點擊「<strong>回復購買</strong>」。請確認目前裝置登入的是原購買時使用的同一 Apple 帳號。</p>
+        </article>
+        <article class="faq-item">
+          <h3>iCloud 同步是如何運作的？</h3>
+          <p>OnAir 預設將專案、排程與社群備忘儲存在本機裝置。解鎖 OnAir Pro 後可開啟個人 iCloud 同步，在登入同一 iCloud 帳號的裝置間保持進度一致。請確認 iPhone「設定」中的 iCloud 雲碟已開啟。</p>
+        </article>
+        <article class="faq-item">
+          <h3>如何將小工具加入主畫面？</h3>
+          <p>在 iPhone 主畫面空白處長按，點擊左上角「<strong>+</strong>」號，搜尋 <strong>OnAir</strong>，即可選擇加入「黑貓陪伴天數」或「專案完成度」桌面小工具。</p>
+        </article>
+      </section>
+
+      <div class="contact-box">
+        <h3>聯絡支援</h3>
+        <p>遇到問題、購買疑問或有任何功能建議，歡迎直接寄信，我們會盡快回覆。</p>
+        <a class="mail-btn" href="mailto:onair.studio@icloud.com">onair.studio@icloud.com</a>
+      </div>
+    </main>
+
     <footer>
-      <span>© 2026 Yuxuan Pan · OnAir Studio</span>
+      <span>© 2026 Yuxuan Pan · OnAir</span>
       <span>
         <a href="llms.txt">llms.txt</a> ·
         <a href="privacy.html" data-lang="en">Privacy Policy</a>
         <a href="privacy.html" data-lang="zh">隐私政策</a>
+        <a href="privacy.html" data-lang="zh-Hant">隱私權政策</a>
       </span>
     </footer>
   </div>
@@ -492,17 +594,29 @@
   <script>
     function setLang(lang) {
       document.documentElement.setAttribute('data-active-lang', lang);
-      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : (lang === 'zh-Hant' ? 'zh-Hant' : 'en');
       document.getElementById('btn-en').classList.toggle('active', lang === 'en');
       document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+      document.getElementById('btn-zh-hant').classList.toggle('active', lang === 'zh-Hant');
     }
-    const urlLang = new URLSearchParams(window.location.search).get('lang');
-    const initLang = (urlLang === 'zh' || urlLang === 'en')
-      ? urlLang
-      : ((navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en');
+    const rawParam = (new URLSearchParams(window.location.search).get('lang') || '').toLowerCase();
+    const navLang = (navigator.language || '').toLowerCase();
+    let initLang = 'en';
+    if (rawParam === 'zh-hant' || rawParam === 'zh-tw' || rawParam === 'zh-hk') {
+      initLang = 'zh-Hant';
+    } else if (rawParam === 'zh' || rawParam === 'zh-hans' || rawParam === 'zh-cn') {
+      initLang = 'zh';
+    } else if (rawParam === 'en') {
+      initLang = 'en';
+    } else if (navLang.startsWith('zh-hant') || navLang.startsWith('zh-tw') || navLang.startsWith('zh-hk') || navLang.startsWith('zh-mo')) {
+      initLang = 'zh-Hant';
+    } else if (navLang.startsWith('zh')) {
+      initLang = 'zh';
+    }
     setLang(initLang);
     document.getElementById('btn-en').addEventListener('click', () => setLang('en'));
     document.getElementById('btn-zh').addEventListener('click', () => setLang('zh'));
+    document.getElementById('btn-zh-hant').addEventListener('click', () => setLang('zh-Hant'));
   </script>
 </body>
 </html>

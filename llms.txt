@@ -1,20 +1,23 @@
-# OnAir Studio (OnAir)
+# OnAir
 
-> OnAir Studio (also known as OnAir / OnAir 自媒体发布日历) is a lightweight, local-first iOS content launch console and release calendar for independent creators and solo makers.
+> OnAir (`OnAir: Content Calendar` / `OnAir - 自媒體發布日曆` / `OnAir - 自媒体发布日历`) is a local-first iPhone manual multi-platform launch board and content calendar for solo creators, writers, and indie makers.
 
 ## Overview
 - **Platform**: iOS 17.0+ (iPhone)
+- **Languages**: English, Simplified Chinese, Traditional Chinese (Taiwan)
 - **Category**: Productivity / Content Release Calendar
-- **Pricing**: Free to start; optional one-time lifetime Pro unlock ($6.99 USD / ¥28 CNY). No recurring subscription.
-- **Privacy & Storage**: Offline-first local storage with optional personal iCloud Drive sync (Pro). No account login required, no ads, no third-party analytics SDKs.
+- **Pricing**: Free to start (1 project, up to 4 platforms, 3 Hall of Hits records); optional one-time OnAir Pro lifetime unlock ($6.99 USD). No recurring subscription.
+- **Privacy & Storage**: Offline-first local storage with optional personal iCloud Drive sync (Pro). No account login or social account linking required, no ads, no third-party analytics SDKs.
 
 ## Core Features
-- **Multi-Platform Launch Board**: Track one post across multiple publishing channels with format-aware status labels (short video, image post, text post, mixed bundle).
-- **Visual Release Calendar**: Schedule release waves by date with local iOS notifications.
-- **Home Screen Widgets**: Small and Medium iOS widgets displaying today's scheduled release progress in real time.
-- **Safe Manual Workflow**: Built strictly as a personal planning and launch-checklist tool; does not use auto-posting APIs or simulated logins.
+- **Multi-Platform Launch Board**: Track one piece of content across all your publishing channels with tactile hardware-style status faders, alt-account switch reminders, and a cyberpunk pixel black-cat broadcast studio companion.
+- **Drag-and-Drop Content Calendar**: Schedule release waves across days with local golden-hour notifications and segmented VU project goal bars.
+- **Community Spots & Hall of Hits**: Store per-community posting rules with pre-flight reminders, log standout posts, and export 3:4 or 4:3 recap cards.
+- **Home Screen Widgets**: Two Small/Medium iOS widgets — Black-Cat Companion Day Counter (with 6 unlockable studio props) and Project Progress meter.
+- **Safe Manual Workflow**: Built strictly as a personal planning and manual launch-checklist console; never uses third-party auto-posting APIs, never stores social passwords, and never silently reads or writes the clipboard.
 
 ## Links
+- App Store: https://apps.apple.com/app/id6847230711
 - Website & Support: https://bayfly0922.github.io/onair-studio/
 - Privacy Policy: https://bayfly0922.github.io/onair-studio/privacy.html
 - Contact: mailto:onair.studio@icloud.com
